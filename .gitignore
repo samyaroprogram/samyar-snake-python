@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+*.class
+bin/
+obj/
+target/
+.vscode/
+.idea/
+*.exe
+*.dll
+*.pdb
+.DS_Store
